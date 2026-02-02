@@ -238,6 +238,7 @@ Updated the diagram to include:
 - RIP route relationship between fw01 and fw-mgmt
 - All hosts labeled with IP addresses
 
+<img width="783" height="735" alt="image" src="https://github.com/user-attachments/assets/f6f290dd-0baf-47d2-809b-dfac35db562d" />
 
 
 ---
