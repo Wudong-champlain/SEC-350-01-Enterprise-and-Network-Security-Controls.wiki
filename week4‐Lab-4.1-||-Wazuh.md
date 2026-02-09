@@ -47,7 +47,7 @@ User: admin
 Password: ScEFnf?pjZHYyjbRXoAQzfCLn43Hv2gb
 ```
 
-✅ **Evidence to capture:** 
+✅ **Evidence:** 
 
 <img width="389" height="66" alt="{F936B1CB-F227-4BDC-AED8-D4DE9AB63119}" src="https://github.com/user-attachments/assets/f7c2e62a-9417-4f70-87d5-f1ec744328be" />
 
