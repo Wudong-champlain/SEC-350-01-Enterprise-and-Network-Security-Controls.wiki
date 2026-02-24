@@ -485,3 +485,4 @@ ICMP (ping) did not respond, but that did not mean Wazuh wouldn't work.
 This lab showed me why removing static routes and using port forwarding is safer. When rw01 had a route to the DMZ, it could try to reach anything in that network. After removing the route, only the services I intentionally exposed were reachable, like HTTP to web01 and SSH to the jump box. The jump box also makes remote access more controlled, because users land on a limited account first instead of going straight to internal systems. Installing the Wazuh agent on the jump box was a good final step because it proved the DMZ host can still be monitored securely without opening the DMZ to the internet.
 
 ---
+<img width="987" height="966" alt="image" src="https://github.com/user-attachments/assets/8474a090-aafb-435c-a07a-d0c7830f110d" />
