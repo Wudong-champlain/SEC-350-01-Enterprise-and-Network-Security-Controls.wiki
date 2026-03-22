@@ -434,6 +434,11 @@ ssh wu@172.16.150.2
 
 That worked and was the cleanest way to manage edge01 directly from inside the LAN.
 
+For example, one easy way to manage edge01 is to put all of your firewall commands into a Google Doc or text file, open that document on mgmt01, SSH from mgmt01 into the firewall, and then copy and paste the commands directly into the VyOS session. On Linux, you can usually copy with Ctrl + Shift + C and paste with Ctrl + Shift + V in the terminal. This is much faster and less error-prone than typing every firewall command by hand in the console.
+
+<img width="1225" height="616" alt="image" src="https://github.com/user-attachments/assets/12953ba9-8eca-4e7a-9333-64599655b0c7" />
+<img width="495" height="25" alt="image" src="https://github.com/user-attachments/assets/f6ba8f5d-fe29-4bae-9563-092456467ca0" />
+
 ---
 
 ## 🔐 Part 6 — Remove the Old web01 Wazuh Agent and Deploy the New nginx Agent
