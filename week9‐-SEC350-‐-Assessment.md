@@ -439,7 +439,7 @@ For example, one easy way to manage edge01 is to put all of your firewall comman
 <img width="1225" height="616" alt="image" src="https://github.com/user-attachments/assets/12953ba9-8eca-4e7a-9333-64599655b0c7" />
 
 When you pasted the command in:
-<img width="1285" height="415" alt="image" src="https://github.com/user-attachments/assets/71ce2f30-fa1d-459a-9c68-55e1f5dd570e" />
+<img width="1290" height="423" alt="image" src="https://github.com/user-attachments/assets/155ed310-3f0c-4fa2-9284-a19d6b10ec1d" />
 
 ---
 
