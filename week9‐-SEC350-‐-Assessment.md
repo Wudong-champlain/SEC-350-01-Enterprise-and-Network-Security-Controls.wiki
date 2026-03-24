@@ -30,7 +30,7 @@ This practical assessment had me rebuild and validate a multi-segment environmen
 This journal is written as both a record of what I did and a detailed rebuild guide. I included the important fixes and checks that mattered during the lab so that someone reading this later can understand both **what** I did and **why** I did it.
 
 > **Important note about WAN IPs:**  
-> My assigned WAN IP for `edge01` was **`10.0.17.177`**. This address was assigned to me by my instructor. Your WAN IP will probably be different, but in this tech journal I use **my assigned IP** so the commands and verification steps match what I actually did. If you are rebuilding your own system, replace my WAN IP with the one assigned to you, or your system will not work correctly.
+> My assigned WAN IP for `edge01` was **`10.0.17.117`**. This address was assigned to me by my instructor. Your WAN IP will probably be different, but in this tech journal I use **my assigned IP** so the commands and verification steps match what I actually did. If you are rebuilding your own system, replace my WAN IP with the one assigned to you, or your system will not work correctly.
 
 ---
 
@@ -52,7 +52,7 @@ This journal is written as both a record of what I did and a detailed rebuild gu
 
 ### `edge01`
 
-- `eth0` WAN: `10.0.17.177/24`
+- `eth0` WAN: `10.0.17.117/24`
 - `eth1` DMZ: `172.16.50.2/29`
 - `eth2` LAN: `172.16.150.2/24`
 
@@ -113,7 +113,7 @@ configure
 set system host-name 'edge01-wu'
 
 set interfaces ethernet eth0 description 'WAN'
-set interfaces ethernet eth0 address '10.0.17.177/24'
+set interfaces ethernet eth0 address '10.0.17.117/24'
 
 set interfaces ethernet eth1 description 'DMZ'
 set interfaces ethernet eth1 address '172.16.50.2/29'
@@ -386,7 +386,7 @@ show nat destination rules
 ```powershell
 hostname
 whoami
-curl http://10.0.17.177
+curl http://10.0.17.117
 ```
 
 This returned HTTP 200 and showed the custom nginx page content.
@@ -397,11 +397,11 @@ This returned HTTP 200 and showed the custom nginx page content.
 
 ### Important management note
 
-When I later tried SSH to 10.0.17.177, it landed on jump, not edge01. That was correct and expected because WAN port 22 was being forwarded to jump.
+When I later tried SSH to 10.0.17.117, it landed on jump, not edge01. That was correct and expected because WAN port 22 was being forwarded to jump.
 
 That meant:
 
-- `ssh wu@10.0.17.177` from the WAN = jump
+- `ssh wu@10.0.17.117` from the WAN = jump
 - to manage edge01 directly, I used either:
   - the Proxmox console, or
   - SSH from mgmt01 to the LAN IP 172.16.150.2
@@ -906,7 +906,7 @@ The assessment required a functional RSA keypair login from Traveler to jump.
 
 ### Why the destination mattered
 
-Because WAN port 22 on 10.0.17.177 was forwarded to jump, SSH to the WAN IP correctly landed on jump, not on edge01.
+Because WAN port 22 on 10.0.17.117 was forwarded to jump, SSH to the WAN IP correctly landed on jump, not on edge01.
 
 ### On Traveler, generate an RSA keypair
 ```powershell
@@ -927,7 +927,7 @@ Paste the public key into authorized_keys.
 
 ### Test from Traveler
 ```powershell
-ssh -i $env:USERPROFILE\.ssh\traveler_jump_rsa wu@10.0.17.177
+ssh -i $env:USERPROFILE\.ssh\traveler_jump_rsa wu@10.0.17.117
 ```
 
 That should land on jump through the WAN SSH port forward.
