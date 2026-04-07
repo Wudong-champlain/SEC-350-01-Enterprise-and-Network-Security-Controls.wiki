@@ -1171,3 +1171,5 @@ The part that helped me most was checking one hop at a time instead of guessing.
 Another thing I learned is that Zeek logs only help when the traffic type matches the log I am expecting. DNS-only captures gave me dns.log, plain HTTP to my nginx server finally gave me http.log, and the second internal capture gave me rdp.log. That made the lab feel a lot more like real troubleshooting and a lot less like just following commands.
 
 ---
+
+<img width="996" height="766" alt="image" src="https://github.com/user-attachments/assets/11314a28-d690-47d3-ab84-6b5785952dfe" />
